@@ -1,0 +1,20 @@
+{
+  "name": "kazoo",
+  "package": "kazoo",
+  "version": "1.0.0",
+  "title": "مكتبة kazoo — عميل ZooKeeper للغة APL",
+  "description": "عميل ZooKeeper. كلمات عربية للغة APL تلف حزمة kazoo.",
+  "entry": "kazoo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kazoo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kazoo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kazoo"
+}
